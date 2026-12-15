@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.6.1
+
+- The calendar waits for the active identity's autonomous mode before enabling the switch. Repeated clicks, older refreshes and opening the calendar again no longer overwrite a pending change.
+- A paused identity's chat header still shows pending approvals, running tasks, and stop requests.
+- Budget & Autonomy separates autonomous activity from pausing the entire identity, and an open calendar shows the change at once. An unavailable state offers a retry.
+
 ## 0.6.0
 
 - - Prefer a newer locally installed `codex` CLI via `CODEX_PATH` when launching `codex-acp` so newly released Codex models appear without waiting on `codex-acp`'s bundled `@openai/codex` dependency (while keeping explicit `CODEX_PATH`, standalone installs, and newer bundled copies untouched). - Add ACP Registry adapter updates across CLI (`the-harness agents update <id>`), API (`POST /api/app/acp` `action="update"`), Desktop Connectors UI, and TUI, exposing `installed_version` and `update_available`. - Auto-invalidate cached ACP model catalogs and warm probe sessions when an adapter or local Codex binary changes, and add a `Refresh` button in the model catalog dialog.

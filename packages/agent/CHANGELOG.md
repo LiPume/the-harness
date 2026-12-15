@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.1
+
+- Flag unconditional custom `context_assembly` inject leaves in topology audits, support retiring narrow zero-use behaviors during topology consolidation, and tighten API and ACP learning review and dreaming hygiene against one-off task bloat.
+
 ## 0.6.0
 
 - Extend the shared Python SSOT Ghost Bot Optimize engine (`GET /api/agent/optimize`), Desktop GUI modal, and Terminal TUI with 0-token display name recommendations (including Chinese-punctuation SOUL.md extraction), explicit physical personal-space folder migration to `~/.harness/workspaces/<BotName>` (guarded against any active chat or background task with reversible move-back Undo), and zero-probing project folder connection.
